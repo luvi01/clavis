@@ -472,7 +472,7 @@ body:not(.sp) #story{display:none!important}
  <div class="wrap">
   <nav class="nav">
    <a class="brand" href="#top"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#ff4f1f" stroke-width="3"><circle cx="9" cy="14" r="6"/><path d="M15 14h11M22 14v6" stroke-linecap="round"/></svg>CLAVIS</a>
-   <span><a href="#product">Lock</a><a href="#loan">Loan</a><a href="#customers">Customers</a><a href="#model">Pricing</a><a href="#story">Our story</a><a href="Clavis_Loan_White_Paper_2035.pdf" target="_blank" rel="noopener" style="color:#ff8a62">White paper</a><a href="Clavis_Lock_CL-3_Data_Sheet.pdf" target="_blank" rel="noopener" style="color:#ff8a62">Data sheet</a><a class="cta" href="#contact">Contact</a></span>
+   <span><a href="#loan">Loan</a><a href="#product">Lock</a><a href="#customers">Customers</a><a href="#model">Pricing</a><a href="#story">Our story</a><a href="Clavis_Loan_White_Paper_2035.pdf" target="_blank" rel="noopener" style="color:#ff8a62">White paper</a><a href="Clavis_Lock_CL-3_Data_Sheet.pdf" target="_blank" rel="noopener" style="color:#ff8a62">Data sheet</a><a class="cta" href="#contact">Contact</a></span>
   </nav>
   <div class="txt">
    <p class="mono asof">FLEET STATUS · 12 DEC 2035 · 09:41 UTC</p>
@@ -554,11 +554,75 @@ body:not(.sp) #story{display:none!important}
  </div>
 </section>
 
-<section class="band pale" id="product">
+<section class="band pale" id="loan">
+ <div class="wrap">
+  <p class="mono" style="color:var(--key)">THE CLAVIS LOAN</p>
+  <h2>The fleet sits in its own company, so a failed operator can be replaced while the loan runs on.</h2>
+  <p class="sub">Every Clavis Loan uses the same documents. In our example a lender advances $3.6M on a $6M satellite, a 100 kW computer rented for $2M a year. Each lender sets its own share.</p>
+  <div class="cast">
+   <div><em>RENTS</em><b>Tenant</b><span>An AI lab. Rents one computer for $2M a year.</span></div>
+   <div class="cpay"><em>BORROWS · PAYS CLAVIS</em><b>Fleet company</b><span>Set up for one fleet. Owns the satellites, the licence and the tenant contracts.</span></div>
+   <div><em>FLIES THE FLEET</em><b>Operator</b><span>The entrepreneur. Puts in the other $2.4M, flies the fleet and takes the profit, paid last.</span></div>
+   <div><em>LENDS · DECIDES</em><b>Lender</b><span>A bank or credit fund. Lends the $3.6M and requires the lock.</span></div>
+  </div>
+  <div class="two">
+   <div><p class="chip">WHO PAYS WHOM ON ONE SATELLITE</p><div class="flow">
+    <svg viewBox="0 0 500 490" role="img" aria-label="Who pays whom on one satellite. The tenant pays 2 million dollars of rent a year to the fleet company. The lender lends it 3.6 million dollars. The fleet company pays Clavis 60,000 dollars for the lock and 43,200 dollars a year. Each lender pays Clavis 300,000 dollars a year for live data.">
+     <defs><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2456ff"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#ff4f1f"/></marker><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#0b0e14"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#0a8f5b"/></marker></defs>
+     <g font-size="21" font-weight="600" text-anchor="middle">
+      <rect x="8" y="10" width="160" height="68" rx="6" fill="#0a8f5b"/><text x="88" y="52" fill="#fff">Tenant</text>
+      <rect x="292" y="10" width="200" height="68" rx="6" fill="#0b0e14"/><text x="392" y="52" fill="#fff">Fleet company</text>
+      <rect x="8" y="212" width="160" height="68" rx="6" fill="#2456ff"/><text x="88" y="254" fill="#fff">Lender</text>
+      <rect x="292" y="412" width="200" height="68" rx="6" fill="#ff4f1f"/><text x="392" y="454" fill="#fff">Clavis</text>
+     </g>
+     <g font-size="18" font-weight="600">
+      <path d="M168 44 H284" fill="none" stroke="#0a8f5b" stroke-width="3.5" marker-end="url(#mg)"/><text x="226" y="30" fill="#0a8f5b" text-anchor="middle">$2M a year</text>
+      <path d="M88 212 C88 130 230 150 318 85" fill="none" stroke="#2456ff" stroke-width="3.5" marker-end="url(#mb)"/><text x="196" y="182" fill="#2456ff">$3.6M loan</text>
+      <path d="M392 78 V404" fill="none" stroke="#ff4f1f" stroke-width="3.5" marker-end="url(#mr)"/><g fill="#ff4f1f" text-anchor="end"><text x="378" y="236">$60,000 a lock</text><text x="378" y="260">$43,200 a year</text></g>
+      <path d="M88 280 C88 390 180 446 284 446" fill="none" stroke="#ff4f1f" stroke-width="2" marker-end="url(#mr)"/><g fill="#ff4f1f" font-weight="400"><text x="8" y="436">$300,000 a year</text><text x="8" y="460">for live data</text></g>
+     </g>
+    </svg>
+    </div></div>
+   <div><p class="chip d">IF THE OPERATOR FAILS</p>
+    <div class="tl3 col" role="img" aria-label="Day 0 the lender declares a default, day 7 a backup operator is in command, day 30 rent flows again">
+     <div><em>DAY 0</em><b>Default declared</b><span>The lender calls it. The Clavis lock cuts the failed operator off.</span></div>
+     <div><em>DAY 7</em><b>Backup in command</b><span>An operator the FCC approved before launch takes over. Tenants keep their contracts.</span></div>
+     <div><em>DAY 30</em><b>Rent flows again</b><span>A reserve of three monthly payments pays the lender in between.</span></div>
+    </div>
+    <p class="mono wlab">WHERE $2M OF YEARLY RENT GOES AFTER A DEFAULT</p>
+    <p class="wbar"><i style="flex:4.4;background:#5a6272">$0.44M fees</i><i style="flex:10.8;background:var(--len)">$1.08M to the lender</i><i style="flex:4.8;background:#0b0e14">$0.48M held</i></p><span class="wcap">The backup operator and Clavis are paid first, then the lender in full. The failed operator’s profit is held until the loan is repaid.</span>
+   </div>
+  </div>
+  <div class="also">
+   <div>
+    <p class="mono" style="color:var(--ok)">THE CLAVIS QUEUE</p>
+    <h3>A queue of 58 tenants refills an empty computer.</h3>
+    <ol class="qs">
+     <li><b>Before any default</b><span>Tenants pass credit checks and sign the contract.</span></li>
+     <li><b>A computer falls empty</b><span>The first in line takes it at the agreed rent.</span></li>
+     <li><b>Within 30 days</b><span>Rent pays the lender again.</span></li>
+    </ol>
+    <p class="qrow" role="img" aria-label="58 squares, one for each cleared tenant. The first is next in line."><i class="n"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
+    <p class="cap">The order is fixed, public and audited every year.</p>
+   </div>
+   <div>
+    <p class="mono" style="color:var(--len)">THE LOAN ACCOUNTS</p>
+    <h3>Clavis collects the rent and pays everyone in a fixed order.</h3>
+    <p class="t">The operator never holds the rent.</p>
+    <div class="acct" role="img" aria-label="Rent flows from tenants into Clavis Custody, which pays the flight fee, then custody, then the lender, then the operator.">
+     <b style="background:var(--ok)">Tenants’ rent</b><span>→</span><b style="background:var(--key)">Clavis Custody</b><span>→</span>
+     <ol><li style="background:#5a6272">1 · Operator’s fee</li><li style="background:var(--key)">2 · Clavis fee</li><li style="background:var(--len)">3 · Lender</li><li style="background:#0b0e14">4 · Operator’s profit</li></ol>
+    </div>
+   </div>
+  <p style="margin-top:28px"><a class="tlink" href="Clavis_Loan_White_Paper_2035.pdf" target="_blank" rel="noopener">Read the white paper, The Clavis Loan (PDF, 7 pages) →</a></p>
+ </div>
+</section>
+
+<section class="band" id="product">
  <div class="wrap">
   <p class="mono" style="color:var(--key)">THE CLAVIS LOCK</p>
-  <h2>Two of three keys cut off a failed operator and hand the satellite to a backup. Nobody has to go up.</h2>
-  <p class="sub">The contracts give the lender the right. The lock gives it the means. Clavis, the neutral party, holds the third key and the rent account.</p>
+  <h2>The lock lets a lender take control of a satellite it cannot reach.</h2>
+  <p class="sub">It sits on the computer’s only network line and has three keys, held by the operator, the lender and Clavis. Any two can cut off a failed operator and hand the computer to a backup.</p>
   <div class="prod">
    <div>
     <div class="inset"><p class="mono">WHERE THE LOCK SITS ON THE SATELLITE</p>
@@ -619,70 +683,6 @@ body:not(.sp) #story{display:none!important}
    <div><b>Clavis can never act alone</b><span>We hold one key of three. Starlink only carries the signed commands. It cannot read or forge them.</span></div>
   </div>
   <p class="figcap" style="margin-top:22px"><a href="Clavis_Lock_CL-3_Data_Sheet.pdf" target="_blank" rel="noopener" style="color:var(--key);font-weight:600">Lock data sheet (PDF, 1 page) →</a></p>
- </div>
-</section>
-
-<section class="band" id="loan">
- <div class="wrap">
-  <p class="mono" style="color:var(--key)">THE CLAVIS LOAN</p>
-  <h2>The fleet sits in its own company, so a failed operator can be replaced while the loan runs on.</h2>
-  <p class="sub">Every Clavis Loan uses the same documents. In our example a lender advances $3.6M on a $6M satellite, a 100 kW computer rented for $2M a year. Each lender sets its own share.</p>
-  <div class="cast">
-   <div><em>RENTS</em><b>Tenant</b><span>An AI lab. Rents one computer for $2M a year.</span></div>
-   <div class="cpay"><em>BORROWS · PAYS CLAVIS</em><b>Fleet company</b><span>Set up for one fleet. Owns the satellites, the licence and the tenant contracts.</span></div>
-   <div><em>FLIES · KEY 1</em><b>Operator</b><span>The entrepreneur. Puts in the other $2.4M, flies the fleet and takes the profit, paid last.</span></div>
-   <div><em>DECIDES · KEY 2</em><b>Lender</b><span>A bank or credit fund. Lends the $3.6M and requires the lock.</span></div>
-  </div>
-  <div class="two">
-   <div><p class="chip">WHO PAYS WHOM ON ONE SATELLITE</p><div class="flow">
-    <svg viewBox="0 0 500 490" role="img" aria-label="Who pays whom on one satellite. The tenant pays 2 million dollars of rent a year to the fleet company. The lender lends it 3.6 million dollars. The fleet company pays Clavis 60,000 dollars for the lock and 43,200 dollars a year. Each lender pays Clavis 300,000 dollars a year for live data.">
-     <defs><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2456ff"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#ff4f1f"/></marker><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#0b0e14"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#0a8f5b"/></marker></defs>
-     <g font-size="21" font-weight="600" text-anchor="middle">
-      <rect x="8" y="10" width="160" height="68" rx="6" fill="#0a8f5b"/><text x="88" y="52" fill="#fff">Tenant</text>
-      <rect x="292" y="10" width="200" height="68" rx="6" fill="#0b0e14"/><text x="392" y="52" fill="#fff">Fleet company</text>
-      <rect x="8" y="212" width="160" height="68" rx="6" fill="#2456ff"/><text x="88" y="254" fill="#fff">Lender</text>
-      <rect x="292" y="412" width="200" height="68" rx="6" fill="#ff4f1f"/><text x="392" y="454" fill="#fff">Clavis</text>
-     </g>
-     <g font-size="18" font-weight="600">
-      <path d="M168 44 H284" fill="none" stroke="#0a8f5b" stroke-width="3.5" marker-end="url(#mg)"/><text x="226" y="30" fill="#0a8f5b" text-anchor="middle">$2M a year</text>
-      <path d="M88 212 C88 130 230 150 318 85" fill="none" stroke="#2456ff" stroke-width="3.5" marker-end="url(#mb)"/><text x="196" y="182" fill="#2456ff">$3.6M loan</text>
-      <path d="M392 78 V404" fill="none" stroke="#ff4f1f" stroke-width="3.5" marker-end="url(#mr)"/><g fill="#ff4f1f" text-anchor="end"><text x="378" y="236">$60,000 a lock</text><text x="378" y="260">$43,200 a year</text></g>
-      <path d="M88 280 C88 390 180 446 284 446" fill="none" stroke="#ff4f1f" stroke-width="2" marker-end="url(#mr)"/><g fill="#ff4f1f" font-weight="400"><text x="8" y="436">$300,000 a year</text><text x="8" y="460">for live data</text></g>
-     </g>
-    </svg>
-    </div></div>
-   <div><p class="chip d">IF THE OPERATOR FAILS</p>
-    <div class="tl3 col" role="img" aria-label="Day 0 the lender declares a default, day 7 a backup operator is in command, day 30 rent flows again">
-     <div><em>DAY 0</em><b>Default declared</b><span>The lender calls it. Two keys turn and the failed operator is cut off.</span></div>
-     <div><em>DAY 7</em><b>Backup in command</b><span>An operator the FCC approved before launch takes over. Tenants keep their contracts.</span></div>
-     <div><em>DAY 30</em><b>Rent flows again</b><span>A reserve of three monthly payments pays the lender in between.</span></div>
-    </div>
-    <p class="mono wlab">WHERE $2M OF YEARLY RENT GOES AFTER A DEFAULT</p>
-    <p class="wbar"><i style="flex:4.4;background:#5a6272">$0.44M fees</i><i style="flex:10.8;background:var(--len)">$1.08M to the lender</i><i style="flex:4.8;background:#0b0e14">$0.48M held</i></p><span class="wcap">The backup operator and Clavis are paid first, then the lender in full. The failed operator’s profit is held until the loan is repaid.</span>
-   </div>
-  </div>
-  <div class="also">
-   <div>
-    <p class="mono" style="color:var(--ok)">THE CLAVIS QUEUE</p>
-    <h3>A queue of 58 tenants refills an empty computer.</h3>
-    <ol class="qs">
-     <li><b>Before any default</b><span>Tenants pass credit checks and sign the contract.</span></li>
-     <li><b>A computer falls empty</b><span>The first in line takes it at the agreed rent.</span></li>
-     <li><b>Within 30 days</b><span>Rent pays the lender again.</span></li>
-    </ol>
-    <p class="qrow" role="img" aria-label="58 squares, one for each cleared tenant. The first is next in line."><i class="n"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
-    <p class="cap">The order is fixed, public and audited every year.</p>
-   </div>
-   <div>
-    <p class="mono" style="color:var(--len)">THE LOAN ACCOUNTS</p>
-    <h3>Clavis collects the rent and pays everyone in a fixed order.</h3>
-    <p class="t">The operator never holds the rent.</p>
-    <div class="acct" role="img" aria-label="Rent flows from tenants into Clavis Custody, which pays the flight fee, then custody, then the lender, then the operator.">
-     <b style="background:var(--ok)">Tenants’ rent</b><span>→</span><b style="background:var(--key)">Clavis Custody</b><span>→</span>
-     <ol><li style="background:#5a6272">1 · Operator’s fee</li><li style="background:var(--key)">2 · Clavis fee</li><li style="background:var(--len)">3 · Lender</li><li style="background:#0b0e14">4 · Operator’s profit</li></ol>
-    </div>
-   </div>
-  <p style="margin-top:28px"><a class="tlink" href="Clavis_Loan_White_Paper_2035.pdf" target="_blank" rel="noopener">Read the white paper, The Clavis Loan (PDF, 7 pages) →</a></p>
  </div>
 </section>
 
