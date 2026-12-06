@@ -427,6 +427,7 @@ body:not(.sp) #story{display:none!important}
 .proj em{font:500 11px 'IBM Plex Mono',monospace;font-style:normal;color:var(--soft);position:absolute;left:0;right:0;bottom:-20px}
 .proj{margin-bottom:26px}
 @media(max-width:600px){.proj{gap:3px}.proj b{font-size:9.5px}.proj em{font-size:9px}}
+.story .proj i{background:#7fa2ff}.story .proj .pj i{background:var(--key)}.story .proj{border-bottom-color:rgba(255,255,255,.25)}.story .proj em{color:#8f98aa}.story .facts{border-top-color:rgba(255,255,255,.25)}.story .facts span{color:#c9cfdb}
 </style>
 
 <header class="hero" id="top">
@@ -770,17 +771,6 @@ body:not(.sp) #story{display:none!important}
    </div>
   </div>
  </div>
- <div class="wrap" style="margin-top:56px">
-  <h3 style="font:600 26px/1.15 Archivo,sans-serif;margin:0 0 6px">We expect $12.6 billion of revenue in 2040, even if orbit grows at half the pace of 2035.</h3>
-  <p class="mono" style="color:var(--soft);margin:14px 0 0">CLAVIS REVENUE · <span style="color:var(--ink)">■ BOOKED</span> · <span style="color:var(--key)">■ PROJECTED</span></p>
-  <div class="proj" role="img" aria-label="Clavis revenue, booked 2031 to 2035 and projected 2036 to 2040, rising from 0.1 to 12.6 billion dollars"><div class="" title="2031, $0.1B of revenue"><b>$0.1B</b><i style="height:0.8%"></i><em>2031</em></div><div class="" title="2032, $0.8B of revenue"><b>$0.8B</b><i style="height:6.3%"></i><em>2032</em></div><div class="" title="2033, $3.0B of revenue"><b>$3.0B</b><i style="height:23.8%"></i><em>2033</em></div><div class="" title="2034, $5.9B of revenue"><b>$5.9B</b><i style="height:46.8%"></i><em>2034</em></div><div class="" title="2035, $8.9B of revenue"><b>$8.9B</b><i style="height:70.6%"></i><em>2035</em></div><div class="pj" title="2036 projected, $9.0B of revenue"><b>$9.0B</b><i style="height:71.4%"></i><em>2036</em></div><div class="pj" title="2037 projected, $10.7B of revenue"><b>$10.7B</b><i style="height:84.9%"></i><em>2037</em></div><div class="pj" title="2038 projected, $12.1B of revenue"><b>$12.1B</b><i style="height:96.0%"></i><em>2038</em></div><div class="pj" title="2039 projected, $12.1B of revenue"><b>$12.1B</b><i style="height:96.0%"></i><em>2039</em></div><div class="pj" title="2040 projected, $12.6B of revenue"><b>$12.6B</b><i style="height:100.0%"></i><em>2040</em></div></div>
-  <div class="facts" style="margin-top:22px">
-   <div><b>The fleet grows by 24,000 satellites a year</b><span>Half the 48,000 added in 2035. Independents reach 320,000 satellites in 2040.</span></div>
-   <div><b>Every satellite is replaced after five years</b><span>The fleets of 2031 to 2035 come back for a new loan and a new lock.</span></div>
-   <div><b>Nothing else improves</b><span>We keep four in five launches, at the same $60,000 a lock and $43,200 a year while a loan runs.</span></div>
-  </div>
-  <p class="cap" style="font-size:14px;color:var(--soft);margin-top:14px">If the fleet stopped growing, replacement alone would keep revenue near $8 billion a year. 2036 is flat because the share gains of 2035 do not repeat.</p>
- </div>
 </section>
 
 <section class="band story" id="story">
@@ -857,6 +847,19 @@ body:not(.sp) #story{display:none!important}
   <p class="mono wl">CLAVIS, YEAR BY YEAR</p>
   <div class="prog" role="img" aria-label="Clavis revenue by year. 2031 $0.11 billion, 2032 $0.84 billion, 2033 $2.97 billion, 2034 $5.90 billion, 2035 $8.94 billion."><div class="pr pbars"><span class="pl">Revenue</span><div class="pc" title="2031  revenue $0.11 billion"><b>$0.1B</b><i style="height:3px"></i></div><div class="pc" title="2032  revenue $0.84 billion"><b>$0.8B</b><i style="height:16px"></i></div><div class="pc" title="2033  revenue $2.97 billion"><b>$3.0B</b><i style="height:56px"></i></div><div class="pc" title="2034  revenue $5.90 billion"><b>$5.9B</b><i style="height:112px"></i></div><div class="pc" title="2035  revenue $8.94 billion"><b>$8.9B</b><i style="height:170px" class="on"></i></div></div><div class="pr pyear"><span class="pl"></span><div class="pc mono">2031</div><div class="pc mono">2032</div><div class="pc mono">2033</div><div class="pc mono">2034</div><div class="pc mono">2035</div></div><div class="pr "><span class="pl">Locks fitted</span><div class="pc">1,531</div><div class="pc">11,856</div><div class="pc">44,616</div><div class="pc">97,280</div><div class="pc">160,000</div></div><div class="pr "><span class="pl">Debt behind the locks</span><div class="pc">$5B</div><div class="pc">$43B</div><div class="pc">$161B</div><div class="pc">$352B</div><div class="pc">$578B</div></div></div>
   <p class="src">Revenue is for the year. Locks and debt are running totals at year end.</p>
+
+ <div style="margin-top:64px">
+  <p class="mono" style="color:var(--key);margin-bottom:10px">WHERE WE GO FROM HERE</p>
+  <h3 style="font:600 26px/1.15 Archivo,sans-serif;margin:0 0 6px">We expect $12.6 billion of revenue in 2040, even if orbit grows at half the pace of 2035.</h3>
+  <p class="mono" style="color:var(--soft);margin:14px 0 0">CLAVIS REVENUE · <span style="color:#7fa2ff">■ BOOKED</span> · <span style="color:var(--key)">■ PROJECTED</span></p>
+  <div class="proj" role="img" aria-label="Clavis revenue, booked 2031 to 2035 and projected 2036 to 2040, rising from 0.1 to 12.6 billion dollars"><div class="" title="2031, $0.1B of revenue"><b>$0.1B</b><i style="height:0.8%"></i><em>2031</em></div><div class="" title="2032, $0.8B of revenue"><b>$0.8B</b><i style="height:6.3%"></i><em>2032</em></div><div class="" title="2033, $3.0B of revenue"><b>$3.0B</b><i style="height:23.8%"></i><em>2033</em></div><div class="" title="2034, $5.9B of revenue"><b>$5.9B</b><i style="height:46.8%"></i><em>2034</em></div><div class="" title="2035, $8.9B of revenue"><b>$8.9B</b><i style="height:70.6%"></i><em>2035</em></div><div class="pj" title="2036 projected, $9.0B of revenue"><b>$9.0B</b><i style="height:71.4%"></i><em>2036</em></div><div class="pj" title="2037 projected, $10.7B of revenue"><b>$10.7B</b><i style="height:84.9%"></i><em>2037</em></div><div class="pj" title="2038 projected, $12.1B of revenue"><b>$12.1B</b><i style="height:96.0%"></i><em>2038</em></div><div class="pj" title="2039 projected, $12.1B of revenue"><b>$12.1B</b><i style="height:96.0%"></i><em>2039</em></div><div class="pj" title="2040 projected, $12.6B of revenue"><b>$12.6B</b><i style="height:100.0%"></i><em>2040</em></div></div>
+  <div class="facts" style="margin-top:22px">
+   <div><b>The fleet grows by 24,000 satellites a year</b><span>Half the 48,000 added in 2035. Independents reach 320,000 satellites in 2040.</span></div>
+   <div><b>Every satellite is replaced after five years</b><span>The fleets of 2031 to 2035 come back for a new loan and a new lock.</span></div>
+   <div><b>Nothing else improves</b><span>We keep four in five launches, at the same $60,000 a lock and $43,200 a year while a loan runs.</span></div>
+  </div>
+  <p class="cap" style="font-size:14px;color:var(--soft);margin-top:14px">If the fleet stopped growing, replacement alone would keep revenue near $8 billion a year. 2036 is flat because the share gains of 2035 do not repeat.</p>
+ </div>
 
  </div>
 </section>
