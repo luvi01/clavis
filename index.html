@@ -434,6 +434,17 @@ body:not(.sp) #story{display:none!important}
 .tl3.col{grid-template-columns:1fr;margin:6px 0 22px}.tl3.col:before{left:6px;right:auto;top:6px;bottom:6px;width:2px;height:auto}.tl3.col div{padding:0 0 18px 30px}.tl3.col b{font-size:18px}.tl3.col span{font-size:15px}
 .tlink{color:var(--key);font-weight:600}
 @media(max-width:760px){.cast.c3{grid-template-columns:minmax(0,1fr)}}
+.cast{gap:0 28px;border-top:2px solid var(--ink)}
+.cast div,.cast div.cpay{background:none;border:0;border-radius:0;padding:14px 0 0}
+.also{gap:clamp(28px,5vw,72px)}
+.also>div{border:0;border-top:2px solid var(--ink);border-radius:0;background:none;padding:16px 0 0}
+@media(max-width:760px){.cast{gap:8px}.also>div{padding:14px 0 0}}
+.lane{border:0;border-top:2px solid #7fa2ff;border-radius:0;padding:18px 0 0}
+.law2{gap:clamp(28px,5vw,72px)}
+.two .flow{border:0;background:none;padding:0}
+.states{border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:14px 0 0}
+.prod .inset{border:0;background:none;padding:0;border-radius:0}
+.st3{border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:18px 0 0}
 </style>
 
 <header class="hero" id="top">
@@ -486,7 +497,7 @@ body:not(.sp) #story{display:none!important}
    <div><strong>4 in 5</strong><span>computing satellites not owned by SpaceX carry our lock</span></div>
    <div><strong>160,000</strong><span>locks fitted since 2031</span></div>
    <div><strong>$578B</strong><span>lent behind our locks since 2031</span></div>
-   <div><strong>$58,200</strong><span>a year per satellite, a tenth of what the loan saves</span></div>
+   <div><strong>$60,000</strong><span>per lock, then $43,200 a year per satellite</span></div>
  </div></div>
 </header>
 
@@ -528,7 +539,7 @@ body:not(.sp) #story{display:none!important}
   <p class="mono" style="color:var(--key)">WHY CLAVIS</p>
   <h2>A lender cannot repossess a satellite, so nobody lent against one.</h2>
   <p class="sub">A computing satellite costs $6M and a bank would lend $3.6M of it. But if the operator fails, nobody can go up and take it back. So fleets were paid for by investors who expect 25% a year, when a bank charges 9%.</p>
-  </div><div class="pstat"><strong>$576,000</strong><span>is what an operator loses per satellite in the first year without a bank. That is $115 billion a year across 200,000 satellites.</span><div class="cmp"><p><i style="width:100%;background:var(--key)"></i><b>$900,000</b> return investors expect on $3.6M, at 25%</p><p><i style="width:36%;background:var(--len)"></i><b>$324,000</b> interest a bank charges on $3.6M, at 9%</p></div></div></div>
+  </div><div class="pstat"><strong>$576,000</strong><span>a year is the extra cost, per satellite, of funding $3.6M at 25% and not at 9%.</span><div class="cmp"><p><i style="width:100%;background:var(--key)"></i><b>$900,000</b> return investors expect on $3.6M, at 25%</p><p><i style="width:36%;background:var(--len)"></i><b>$324,000</b> interest a bank charges on $3.6M, at 9%</p></div></div></div>
   <div class="duo">
    <div class="pan">
     <svg viewBox="0 0 600 270" role="img" aria-label="A data hall on Earth with an open door and a way in"><rect width="600" height="270" fill="#f1f3f7"/><rect y="214" width="600" height="56" fill="#d8dce5"/>
@@ -559,57 +570,56 @@ body:not(.sp) #story{display:none!important}
  <div class="wrap">
   <p class="mono" style="color:var(--key)">THE CLAVIS LOAN</p>
   <h2>The fleet sits in its own company, so a failed operator can be replaced while the loan runs on.</h2>
-  <p class="sub">Every Clavis Loan uses the same documents. In our example a lender advances $3.6M on a $6M satellite, a 100 kW computer rented for $2M a year. Each lender sets its own share.</p>
+  <p class="sub">Every Clavis Loan uses the same documents. In our example a lender advances $3.6M on a $6M satellite, a 100 kW computer rented for $2M a year. Each lender decides how much to lend.</p>
   <div class="cast">
    <div><em>RENTS</em><b>Tenant</b><span>An AI lab. Rents one computer for $2M a year.</span></div>
-   <div class="cpay"><em>BORROWS · PAYS CLAVIS</em><b>Fleet company</b><span>Set up for one fleet. Owns the satellites, the licence and the tenant contracts.</span></div>
+   <div class="cpay"><em>BORROWS · PAYS CLAVIS</em><b>Fleet company</b><span>Set up for one fleet and owned by an independent trust, not by the operator. Owns the satellites, the licence and the tenant contracts.</span></div>
    <div><em>FLIES THE FLEET</em><b>Operator</b><span>The entrepreneur. Puts in the other $2.4M, flies the fleet and takes the profit, paid last.</span></div>
    <div><em>LENDS · DECIDES</em><b>Lender</b><span>A bank or credit fund. Lends the $3.6M and requires the lock.</span></div>
   </div>
   <div class="two">
    <div><p class="chip">WHO PAYS WHOM ON ONE SATELLITE</p><div class="flow">
-    <svg viewBox="0 0 500 490" role="img" aria-label="Who pays whom on one satellite. The tenant pays 2 million dollars of rent a year to the fleet company. The lender lends it 3.6 million dollars. The fleet company pays Clavis 60,000 dollars for the lock and 43,200 dollars a year. Each lender pays Clavis 300,000 dollars a year for live data.">
+    <svg viewBox="0 0 500 408" role="img" aria-label="Who pays whom on one satellite. The tenant pays 2 million dollars of rent a year to the fleet company. The lender lends it 3.6 million dollars and is repaid from rent. The fleet company pays Clavis 60,000 dollars for the lock and 43,200 dollars a year.">
      <defs><marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2456ff"/></marker><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#ff4f1f"/></marker><marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#0b0e14"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#0a8f5b"/></marker></defs>
      <g font-size="21" font-weight="600" text-anchor="middle">
-      <rect x="8" y="10" width="160" height="68" rx="6" fill="#0a8f5b"/><text x="88" y="52" fill="#fff">Tenant</text>
-      <rect x="292" y="10" width="200" height="68" rx="6" fill="#0b0e14"/><text x="392" y="52" fill="#fff">Fleet company</text>
-      <rect x="8" y="212" width="160" height="68" rx="6" fill="#2456ff"/><text x="88" y="254" fill="#fff">Lender</text>
-      <rect x="292" y="412" width="200" height="68" rx="6" fill="#ff4f1f"/><text x="392" y="454" fill="#fff">Clavis</text>
+      <rect x="160" y="8" width="180" height="64" rx="6" fill="#0a8f5b"/><text x="250" y="48" fill="#fff">Tenant</text>
+      <rect x="140" y="170" width="220" height="64" rx="6" fill="#0b0e14"/><text x="250" y="210" fill="#fff">Fleet company</text>
+      <rect x="8" y="336" width="200" height="64" rx="6" fill="#2456ff"/><text x="108" y="376" fill="#fff">Lender</text>
+      <rect x="292" y="336" width="200" height="64" rx="6" fill="#ff4f1f"/><text x="392" y="376" fill="#fff">Clavis</text>
      </g>
      <g font-size="18" font-weight="600">
-      <path d="M168 44 H284" fill="none" stroke="#0a8f5b" stroke-width="3.5" marker-end="url(#mg)"/><text x="226" y="30" fill="#0a8f5b" text-anchor="middle">$2M a year</text>
-      <path d="M88 212 C88 130 230 150 318 85" fill="none" stroke="#2456ff" stroke-width="3.5" marker-end="url(#mb)"/><text x="196" y="182" fill="#2456ff">$3.6M loan</text>
-      <path d="M392 78 V404" fill="none" stroke="#ff4f1f" stroke-width="3.5" marker-end="url(#mr)"/><g fill="#ff4f1f" text-anchor="end"><text x="378" y="236">$60,000 a lock</text><text x="378" y="260">$43,200 a year</text></g>
-      <path d="M88 280 C88 390 180 446 284 446" fill="none" stroke="#ff4f1f" stroke-width="2" marker-end="url(#mr)"/><g fill="#ff4f1f" font-weight="400"><text x="8" y="436">$300,000 a year</text><text x="8" y="460">for live data</text></g>
+      <path d="M250 72 V162" fill="none" stroke="#0a8f5b" stroke-width="3.5" marker-end="url(#mg)"/><text x="264" y="124" fill="#0a8f5b">$2M rent a year</text>
+      <path d="M164 336 V242" fill="none" stroke="#2456ff" stroke-width="3.5" marker-end="url(#mb)"/><text x="152" y="282" fill="#2456ff" text-anchor="end">$3.6M loan</text><text x="152" y="304" fill="#5a6272" text-anchor="end" font-weight="400" font-size="16">repaid from rent</text>
+      <path d="M190 234 V328" fill="none" stroke="#2456ff" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#mb)"/>
+      <path d="M330 234 V328" fill="none" stroke="#ff4f1f" stroke-width="3.5" marker-end="url(#mr)"/><g fill="#ff4f1f"><text x="344" y="278">$60,000 a lock</text><text x="344" y="302">$43,200 a year</text></g>
      </g>
     </svg>
     </div></div>
    <div><p class="chip d">IF THE OPERATOR FAILS</p>
     <div class="tl3 col" role="img" aria-label="Day 0 the lender declares a default, day 7 a backup operator is in command, day 30 rent flows again">
-     <div><em>DAY 0</em><b>Default declared</b><span>The lender calls it. The Clavis lock cuts the failed operator off.</span></div>
+     <div><em>DAY 0</em><b>Default declared</b><span>The lender calls the default. Its key and ours cut the failed operator off from the computer.</span></div>
      <div><em>DAY 7</em><b>Backup in command</b><span>An operator the FCC approved before launch takes over. Tenants keep their contracts.</span></div>
-     <div><em>DAY 30</em><b>Rent flows again</b><span>A reserve of three monthly payments pays the lender in between.</span></div>
+     <div><em>DAY 30</em><b>Rent flows again</b><span>A reserve of three monthly payments, paid in by the operator on day one, pays the lender in between.</span></div>
     </div>
     <p class="mono wlab">WHERE $2M OF YEARLY RENT GOES AFTER A DEFAULT</p>
-    <p class="wbar"><i style="flex:4.4;background:#5a6272">$0.44M fees</i><i style="flex:10.8;background:var(--len)">$1.08M to the lender</i><i style="flex:4.8;background:#0b0e14">$0.48M held</i></p><span class="wcap">The backup operator and Clavis are paid first, then the lender in full. The failed operator’s profit is held until the loan is repaid.</span>
+    <p class="wbar"><i style="flex:4.4;background:#5a6272">$0.44M fees</i><i style="flex:10.8;background:var(--len)">$1.08M to the lender</i><i style="flex:4.8;background:#0b0e14">$0.48M held</i></p><span class="wcap">The backup operator ($0.40M) and our custody fee ($0.04M) are paid first, then the lender’s $1.08M of interest and repayment. The failed operator’s profit is held as extra cover until the loan is repaid.</span>
    </div>
   </div>
   <div class="also">
    <div>
     <p class="mono" style="color:var(--ok)">THE CLAVIS QUEUE</p>
-    <h3>A queue of 58 tenants refills an empty computer.</h3>
+    <h3>If a tenant leaves, the next cleared tenant takes the computer.</h3>
     <ol class="qs">
-     <li><b>Before any default</b><span>Tenants pass credit checks and sign the contract.</span></li>
+     <li><b>In advance</b><span>Tenants pass credit checks and sign the standard contract.</span></li>
      <li><b>A computer falls empty</b><span>The first in line takes it at the agreed rent.</span></li>
-     <li><b>Within 30 days</b><span>Rent pays the lender again.</span></li>
     </ol>
     <p class="qrow" role="img" aria-label="58 squares, one for each cleared tenant. The first is next in line."><i class="n"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
-    <p class="cap">The order is fixed, public and audited every year.</p>
+    <p class="cap">58 tenants are in line today. The order is fixed and audited every year.</p>
    </div>
    <div>
     <p class="mono" style="color:var(--len)">THE LOAN ACCOUNTS</p>
     <h3>Clavis collects the rent and pays everyone in a fixed order.</h3>
-    <p class="t">The operator never holds the rent.</p>
+    <p class="t">Rent goes into the fleet company’s account at Clavis Custody. The operator never holds it.</p>
     <div class="acct" role="img" aria-label="Rent flows from tenants into Clavis Custody, which pays the flight fee, then custody, then the lender, then the operator.">
      <b style="background:var(--ok)">Tenants’ rent</b><span>→</span><b style="background:var(--key)">Clavis Custody</b><span>→</span>
      <ol><li style="background:#5a6272">1 · Operator’s fee</li><li style="background:var(--key)">2 · Clavis fee</li><li style="background:var(--len)">3 · Lender</li><li style="background:#0b0e14">4 · Operator’s profit</li></ol>
@@ -623,7 +633,7 @@ body:not(.sp) #story{display:none!important}
  <div class="wrap">
   <p class="mono" style="color:var(--key)">THE CLAVIS LOCK</p>
   <h2>The lock lets a lender take control of a satellite it cannot reach.</h2>
-  <p class="sub">It sits on the computer’s only network line and has three keys, held by the operator, the lender and Clavis. Any two can cut off a failed operator and hand the computer to a backup.</p>
+  <p class="sub">It sits on the computer’s only network line and has three keys, held by the operator, the lender and Clavis. Every action needs two. Only the lender and Clavis together can cut off a failed operator.</p>
   <div class="prod">
    <div>
     <div class="inset"><p class="mono">WHERE THE LOCK SITS ON THE SATELLITE</p>
@@ -642,8 +652,8 @@ body:not(.sp) #story{display:none!important}
     <g fill="#7fe0a8"><rect x="458" y="172" width="24" height="5"/><rect x="506" y="172" width="24" height="5"/><rect x="554" y="172" width="24" height="5"/><rect x="602" y="172" width="24" height="5"/><rect x="650" y="194" width="24" height="5"/></g>
     <rect x="452" y="304" width="228" height="20" fill="#e3e7ef" stroke="#0b0e14" stroke-width="1.5"/>
     <path d="M388 216V60H404" fill="none" stroke="#ff4f1f" stroke-width="1.5"/>
-    <g font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle"><text x="70" y="376" fill="#0b0e14">Satellite</text><text x="330" y="376" fill="#ff4f1f">Clavis lock</text><text x="565" y="376" fill="#0b0e14">Financed compute</text>
-    <g font-size="25" font-weight="400" fill="#5a6272"><text x="70" y="406">flown by the operator</text><text x="330" y="405">310 mm · 6 kg</text><text x="565" y="405">the lender’s collateral</text></g>
+    <g font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle"><text x="70" y="376" fill="#0b0e14">Satellite</text><text x="330" y="376" fill="#ff4f1f">Clavis lock</text><text x="565" y="376" fill="#0b0e14">Computer</text>
+    <g font-size="25" font-weight="400" fill="#5a6272"><text x="70" y="406">flown by the operator</text><text x="330" y="405">310 mm · 6 kg</text><text x="565" y="405">rented by the tenant</text></g>
     <text x="410" y="56" text-anchor="start" fill="#ff4f1f" font-size="26">the only switch</text><text x="410" y="84" text-anchor="start" fill="#5a6272" font-size="24" font-weight="400">on the network line</text></g>
    </svg>
     </div>
@@ -675,7 +685,7 @@ body:not(.sp) #story{display:none!important}
   <div class="pairs3">
    <div><p class="dots"><i></i><i style="border-color:var(--len)"></i></p><b>Operator + Lender</b><span>Loan repaid. The lock is released for good.</span></div>
    <div><p class="dots"><i style="border-color:var(--len)"></i><i style="border-color:var(--key)"></i></p><b>Lender + Clavis</b><span>Operator failed. A backup operator takes over.</span></div>
-   <div><p class="dots"><i></i><i style="border-color:var(--key)"></i></p><b>Operator + Clavis</b><span>A court reversed the default. The first operator returns.</span></div>
+   <div><p class="dots"><i></i><i style="border-color:var(--key)"></i></p><b>Operator + Clavis</b><span>Only on a court order that reverses the default. The first operator returns.</span></div>
   </div>
   <p class="mono" style="margin-top:34px;color:var(--soft)">WHY A FAILED OPERATOR CANNOT HOLD ON</p>
   <div class="facts" style="margin-top:10px">
@@ -690,11 +700,11 @@ body:not(.sp) #story{display:none!important}
 <section class="band pale" id="customers">
  <div class="wrap">
   <p class="mono" style="color:var(--key)">CUSTOMERS</p>
-  <h2>Lenders require the lock. Fleets fit it. Tenants keep computing.</h2>
+  <h2>Lenders require the lock. Operators fit it. Tenants keep their contracts.</h2>
   <div class="cast c3">
    <div><em>90 LENDERS</em><b>For lenders</b><span>Lend against a satellite you can never reach. You hold a key, you call the default and you watch your collateral live.</span></div>
-   <div class="cpay"><em>FLEET COMPANIES AND OPERATORS</em><b>For fleets</b><span>Borrow at 9% where investors ask 25%. That saves $576,000 per satellite in the first year, for $58,200.</span></div>
-   <div><em>AI LABS</em><b>For tenants</b><span>Your contract survives a change of operator. Cleared tenants in the Clavis queue get the next free computer.</span></div>
+   <div class="cpay"><em>FLEET COMPANIES AND OPERATORS</em><b>For operators</b><span>Borrow at 9% where investors ask 25%. That saves $576,000 per satellite in the first year, for $58,200.</span></div>
+   <div><em>AI LABS</em><b>For tenants</b><span>Your contract survives a change of operator. The computer is wiped at the handover, you reload your work and you pay nothing while it is offline.</span></div>
   </div>
   <p class="quote" style="margin-top:36px;max-width:46em">“We raised $1.08 billion of debt against 300 satellites, from a syndicate Northgate led. Without the lock, the term sheet was equity only.”<small>Dana Whitlock, chief financial officer, Perigee</small></p>
   <p class="mono" style="margin-top:40px;color:var(--soft)">WHY LENDERS KEEP WRITING CLAVIS INTO THE LOAN</p>
@@ -712,18 +722,18 @@ body:not(.sp) #story{display:none!important}
   <h2>Four prices, the same for every fleet.</h2>
   <div class="unit" style="border-top:2px solid var(--ink)">
    <div><strong>$60,000</strong><span>per lock, once. Fitted at the factory, paid by the fleet company and financed with the loan</span></div>
-   <div><strong>$43,200</strong><span>a year per satellite while the loan runs, 1.2% of the amount lent. Paid from tenant rent</span></div>
+   <div><strong>$43,200</strong><span>custody fee, a year per satellite while the loan runs. It is 1.2% of the amount lent, paid from tenant rent</span></div>
    <div><strong>$300,000</strong><span>a year per lender, for live data on its collateral</span></div>
    <div><strong>$30,000</strong><span>per satellite when an operator is changed. Paid by the lender</span></div>
   </div>
-  <p class="fnote">Over a four-year loan that is $58,200 a year per satellite, a tenth of the $576,000 the loan saves.</p>
+  <p class="fnote">Lock and custody fee average $58,200 a year per satellite over a four-year loan, a tenth of the $576,000 the loan saves in its first year.</p>
  </div>
 </section>
 
 <section class="band" id="fleet" style="border-top:1px solid var(--line)">
  <div class="wrap">
   <p class="mono" style="color:var(--key)">CLAVIS IN 2035</p>
-  <h2>160,000 satellites carry our lock, four in five of those outside SpaceX.</h2>
+  <h2>Four in five computing satellites not owned by SpaceX carry our lock.</h2>
   <div class="fun" role="img" aria-label="60 GW in orbit, of which 40 GW is SpaceX and 20 GW is independent, of which 16 GW flies a Clavis lock">
    <div class="fr"><p class="fb"><i style="flex:60;background:#0b0e14"></i></p><p class="fl"><b>60 GW</b> of compute in orbit in 2035</p></div>
    <div class="fr"><p class="fb"><i style="flex:40;background:#aab1c0"></i><i style="flex:20;background:var(--len)"></i></p><p class="fl"><b>40 GW</b> is SpaceX’s own. <b style="color:var(--len)">20 GW</b> belongs to independent fleets, 200,000 satellites and $1.2 trillion of hardware.</p></div>
@@ -733,7 +743,7 @@ body:not(.sp) #story{display:none!important}
  <div class="wrap trac" style="margin-top:48px">
   <div>
    <h3 style="font:600 26px/1.15 Archivo,sans-serif;margin:0 0 8px">Four years from the first lock to 160,000.</h3>
-   <p class="sub">Each square is 2,000 independent satellites, coloured by the year it got a lock. Debt is the total lent since 2031.</p>
+   <p class="sub">Each square is 2,000 independent satellites, coloured by the year it got a lock. Debt is the total lent since 2031, and loan size varies a little by year.</p>
   </div>
   <div>
    <div class="ug" role="img" aria-label="Grid of 100 squares, each 2,000 satellites. 80 are filled. 1 by 2031, 11 by 2032, 33 by 2033, 56 by 2034 and 80 by 2035."><i style="background:#b8c8ff;border-color:#b8c8ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#8aa5ff;border-color:#8aa5ff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#5a7dff;border-color:#5a7dff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#2456ff;border-color:#2456ff"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i style="background:#ff4f1f;border-color:#ff4f1f"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -747,21 +757,11 @@ body:not(.sp) #story{display:none!important}
   </div>
  </div>
  <div class="wrap">
-  <div class="rev">
-   <h3>Revenue was $8.5 billion in 2035, two thirds of it yearly custody.</h3>
-   <p class="mono" style="margin:18px 0 8px;color:var(--soft)">2035 REVENUE BY SOURCE</p>
-   <div class="rbar" role="img" aria-label="Revenue split: custody 5.6 billion, locks 2.9 billion, lender data 27 million, operator-change fees 22 million"><i style="flex:5566;background:#0b0e14"></i><i style="flex:2851;background:#ff4f1f"></i><i style="flex:27;background:#2456ff"></i><i style="flex:22;background:#0a8f5b"></i></div>
-   <div class="rleg">
-    <div><strong><i style="background:#0b0e14"></i>$5.6B</strong><span>Custody, $43,200 a year on 128,400 satellites, the 2035 average.</span></div>
-    <div><strong><i style="background:#ff4f1f"></i>$2.9B</strong><span>Locks, 47,520 sold at $60,000.</span></div>
-    <div><strong><i style="background:#2456ff"></i>$27M</strong><span>Live data on their collateral, 90 lenders at $300,000.</span></div>
-    <div><strong><i style="background:#0a8f5b"></i>$22M</strong><span>Operator changes, $30,000 on 719 satellites.</span></div>
-   </div>
-   <div class="unit" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-    <div><strong>$4.0B</strong><span>operating profit</span></div>
-    <div><strong>190 of 209</strong><span>financings signed in 2035 name Clavis</span></div>
-    <div><strong>$11.6B</strong><span>a year if every independent satellite carried a lock, 200,000 at $58,200</span></div>
-   </div>
+  <div class="unit" style="border-top:2px solid var(--ink);margin-top:56px">
+   <div><strong>190 of 209</strong><span>financings signed in 2035 name Clavis</span></div>
+   <div><strong>90</strong><span>lenders use the Clavis Loan documents</span></div>
+   <div><strong>719</strong><span>satellites changed operator in 2035</span></div>
+   <div><strong>$8.5B</strong><span>revenue in 2035, two thirds of it custody fees</span></div>
   </div>
  </div>
 </section>
@@ -832,7 +832,7 @@ body:not(.sp) #story{display:none!important}
   <div class="red">
    <div class="rl"><span class="y">2026</span><div><p class="c">The door shuts and opens within a week.</p><p class="w">On 19 November the lenders behind a $40 billion chip financing for SpaceX sought to bar every financed chip from being launched into orbit. A chip in orbit cannot be taken back, so it cannot back a loan.</p><p class="w">Six days later the FCC cleared SpaceX to launch up to one million computing satellites. The regulator opened orbit. Credit closed it.</p></div></div>
    <div class="rl"><span class="y">2027–29</span><div><p class="c">Compute has to leave the ground, and only one company can pay for it.</p><p class="w">The wait to connect a new data centre to the grid goes from four years to seven, and demand for inference does not slow. SpaceX pays for its own constellation in equity and keeps it for Grok and its own models. Rival labs rent from independent operators, who must now build in orbit too.</p><p class="w">Launch stops being the obstacle. Blue Origin, Rocket Lab, Stoke and Relativity fly heavy rockets and sell to anyone. One piece is missing. No lender will finance the satellites, because no lender can take the chips back.</p><p class="w">In 2028 the FCC lets a constellation name a backup operator in advance, so changing who flies needs only a notice. In 2029 Clavis is founded and starts lobbying for the Space Protocol.</p></div></div>
-   <div class="rl"><span class="y">2030</span><div><p class="c">The treaty takes effect and the first loan is signed.</p><p class="w"><em>Northgate’s credit committee says, “We don’t want the chips. We want the coupon.”</em>The Protocol comes into force, so a lender’s claim on a satellite can be registered. Starcloud is our anchor customer. Northgate commits $302M against 84 of its satellites, and the loan is drawn when they fly in November 2031. If the operator fails, a backup operator takes over and the rent keeps paying the debt.</p><p class="w">Clavis is the collateral agent. It is the first <a href="Clavis_Loan_White_Paper_2035.pdf" target="_blank" rel="noopener" style="color:#ff8a62">Clavis Loan</a>, and its terms become the industry standard.</p></div></div>
+   <div class="rl"><span class="y">2030</span><div><p class="c">The treaty takes effect and the first loan is signed.</p><p class="w"><em>Northgate’s credit committee says, “We don’t want the chips. We want the coupon.”</em>The Protocol comes into force, so a lender’s claim on a satellite can be registered. Starcloud signs as our anchor customer. Northgate commits $302M against the 84 satellites Starcloud flies, and the loan is drawn when they launch in November 2031. If the operator fails, a backup operator takes over and the rent keeps paying the debt.</p><p class="w">Clavis is the collateral agent. It is the first <a href="Clavis_Loan_White_Paper_2035.pdf" target="_blank" rel="noopener" style="color:#ff8a62">Clavis Loan</a>, and its terms become the industry standard.</p></div></div>
    <div class="rl"><span class="y">2032</span><div><p class="c">The first default, and it works.</p><p class="w">Vesper Compute files for bankruptcy with six satellites in orbit. The lenders declare a default, two keys turn, and a backup operator is in command within a week. The reserve covers every payment.</p><p class="w">The key commands travel over Starlink’s laser network, as every command to a lock does, so nothing waits for a ground antenna. Tenants reconnect and rent flows again in 27 days.</p><p class="w">That year the United States joins the Protocol.</p></div></div>
    <div class="rl fin"><span class="y">2035</span><div><p class="c">The standard.</p><p class="w">60 GW of compute is in orbit. Independent operators fly 200,000 satellites and four in five carry the lock. That is $578 billion of debt that could not exist in 2026. In November Starcloud repaid the first loan we signed.</p></div></div>
   </div>
@@ -849,7 +849,7 @@ body:not(.sp) #story{display:none!important}
   <div class="facts" style="margin-top:22px">
    <div><b>The fleet grows by 24,000 satellites a year</b><span>Half the 48,000 added in 2035. Independents reach 320,000 satellites in 2040.</span></div>
    <div><b>Every satellite is replaced after five years</b><span>The fleets of 2031 to 2035 come back for a new loan and a new lock.</span></div>
-   <div><b>Nothing else improves</b><span>We fit four in five launches, fewer than the nine in ten of 2035, at the same $60,000 a lock and $43,200 a year while a loan runs.</span></div>
+   <div><b>Nothing else improves</b><span>We fit four in five launches, at the same $60,000 a lock and $43,200 a year while a loan runs.</span></div>
   </div>
   <p class="cap" style="font-size:14px;color:var(--soft);margin-top:14px">If the fleet stopped growing, replacement alone would keep revenue between $7 billion and $8 billion a year.</p>
  </div>
