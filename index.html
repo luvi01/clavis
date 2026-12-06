@@ -419,6 +419,14 @@ body:not(.sp) #story{display:none!important}
 .fb{display:flex;height:34px;margin:0;gap:2px}.fb i{display:block;border-radius:3px}
 .fl{margin:8px 0 0;font-size:17px;color:var(--soft);max-width:none}.fl b{font:700 22px Archivo,sans-serif;color:var(--ink)}
 .fnote{margin-top:22px;font-size:17px;border-left:3px solid var(--key);padding-left:14px;max-width:44em}
+.proj{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;height:220px;margin-top:10px;align-items:end;border-bottom:1px solid var(--line)}
+.proj div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;position:relative;padding-bottom:0}
+.proj i{display:block;background:var(--ink);border-radius:4px 4px 0 0;min-height:2px}
+.proj .pj i{background:var(--key)}
+.proj b{font:600 13px Inter,sans-serif;margin-bottom:4px}
+.proj em{font:500 11px 'IBM Plex Mono',monospace;font-style:normal;color:var(--soft);position:absolute;left:0;right:0;bottom:-20px}
+.proj{margin-bottom:26px}
+@media(max-width:600px){.proj{gap:3px}.proj b{font-size:9.5px}.proj em{font-size:9px}}
 </style>
 
 <header class="hero" id="top">
@@ -743,7 +751,7 @@ body:not(.sp) #story{display:none!important}
    <div class="fr"><p class="fb"><i style="flex:40;background:#aab1c0"></i><i style="flex:20;background:var(--len)"></i></p><p class="fl"><b>40 GW</b> is SpaceX’s own, paid in equity. <b style="color:var(--len)">20 GW</b> belongs to independents, every fleet that is not SpaceX. 200,000 satellites and $1.2 trillion of hardware.</p></div>
    <div class="fr"><p class="fb"><i style="flex:40;background:transparent"></i><i style="flex:16;background:var(--key)"></i><i style="flex:4;background:#d5ddff"></i></p><p class="fl"><b style="color:var(--key)">16 GW</b> flies a Clavis lock. 160,000 satellites and $578 billion of debt raised since 2031.</p></div>
   </div>
-  <p class="fnote">200,000 satellites at $58,200 a year is $11.6 billion. We serve 80% of the satellites flying and won 91% of the financings signed in 2035, 190 of 209. Revenue was $8.9 billion because locks fitted during the year pay custody for part of it. Satellites last five years, so every fleet is rebuilt and refinanced with a new lock, and every 100,000 new independent satellites add $5.8 billion a year.</p>
+  <p class="fnote">200,000 satellites at $58,200 a year is $11.6 billion. We serve 80% of the satellites flying and won 91% of the financings signed in 2035, 190 of 209. Revenue was $8.9 billion because locks fitted during the year pay custody for part of it.</p>
  </div>
  <div class="wrap trac" style="margin-top:48px">
   <div>
@@ -761,6 +769,17 @@ body:not(.sp) #story{display:none!important}
     <span><i style="background:#ff4f1f"></i><b>2035</b>160,000<em>$578B</em></span>
    </div>
   </div>
+ </div>
+ <div class="wrap" style="margin-top:56px">
+  <h3 style="font:600 26px/1.15 Archivo,sans-serif;margin:0 0 6px">We expect $12.6 billion of revenue in 2040, even if orbit grows at half the pace of 2035.</h3>
+  <p class="mono" style="color:var(--soft);margin:14px 0 0">CLAVIS REVENUE · <span style="color:var(--ink)">■ BOOKED</span> · <span style="color:var(--key)">■ PROJECTED</span></p>
+  <div class="proj" role="img" aria-label="Clavis revenue, booked 2031 to 2035 and projected 2036 to 2040, rising from 0.1 to 12.6 billion dollars"><div class="" title="2031, $0.1B of revenue"><b>$0.1B</b><i style="height:0.8%"></i><em>2031</em></div><div class="" title="2032, $0.8B of revenue"><b>$0.8B</b><i style="height:6.3%"></i><em>2032</em></div><div class="" title="2033, $3.0B of revenue"><b>$3.0B</b><i style="height:23.8%"></i><em>2033</em></div><div class="" title="2034, $5.9B of revenue"><b>$5.9B</b><i style="height:46.8%"></i><em>2034</em></div><div class="" title="2035, $8.9B of revenue"><b>$8.9B</b><i style="height:70.6%"></i><em>2035</em></div><div class="pj" title="2036 projected, $9.0B of revenue"><b>$9.0B</b><i style="height:71.4%"></i><em>2036</em></div><div class="pj" title="2037 projected, $10.7B of revenue"><b>$10.7B</b><i style="height:84.9%"></i><em>2037</em></div><div class="pj" title="2038 projected, $12.1B of revenue"><b>$12.1B</b><i style="height:96.0%"></i><em>2038</em></div><div class="pj" title="2039 projected, $12.1B of revenue"><b>$12.1B</b><i style="height:96.0%"></i><em>2039</em></div><div class="pj" title="2040 projected, $12.6B of revenue"><b>$12.6B</b><i style="height:100.0%"></i><em>2040</em></div></div>
+  <div class="facts" style="margin-top:22px">
+   <div><b>The fleet grows by 24,000 satellites a year</b><span>Half the 48,000 added in 2035. Independents reach 320,000 satellites in 2040.</span></div>
+   <div><b>Every satellite is replaced after five years</b><span>The fleets of 2031 to 2035 come back for a new loan and a new lock.</span></div>
+   <div><b>Nothing else improves</b><span>We keep four in five launches, at the same $60,000 a lock and $43,200 a year while a loan runs.</span></div>
+  </div>
+  <p class="cap" style="font-size:14px;color:var(--soft);margin-top:14px">If the fleet stopped growing, replacement alone would keep revenue near $8 billion a year. 2036 is flat because the share gains of 2035 do not repeat.</p>
  </div>
 </section>
 
